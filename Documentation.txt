@@ -1,0 +1,41 @@
+Hackathon
+
+College Attendance Tracker:
+
+Main Objectives for this  Problem Statement:
+Develop a simple, user-friendly attendance tracker portal for students and management
+Enable students and staff to monitor attendance performance seamlessly
+Facilitate student-faculty communication to resolve attendance issues
+Simplify attendance management for faculty, improving accuracy and efficiency
+
+System Interfaces:
+Student Portal:
+   View personal attendance records and performance metrics
+   Manage attendance-related queries directly
+
+2. Staff & Management Portal:
+   Manage and update student attendance data
+   Access comprehensive dashboards with attendance statistics and analytics
+
+Features implemented for this web portal:
+The Simple  College Attendance Tracker Portal like Basic ERP System.
+There are Two Interfaces: 1. Access to Students.  2. Access to Staff & Management.
+Student portal for viewing attendance records and performance
+Communication system for attendance issue resolution
+Staff portal for managing student attendance and records
+Dashboard analytics with attendance statistics
+
+Insights:
+Enhancing UI/UX with animations increases user engagement
+Real-time analytics empower proactive attendance management
+Communication tools improve transparency and reduce misunderstandings
+
+Conclusion 
+
+Key Takeaways:
+The College Attendance Tracker portal effectively bridges communication between students and faculty
+Dual portals and dashboard analytics streamline attendance management and performance monitoring
+Creative animations and interactive features enhance presentation impact and user experience
+
+
+
